@@ -1,0 +1,62 @@
+
+<div class="content">
+  <div class="history">
+    <h2>histórico de posts e noticías</h2>
+    <app-carousel></app-carousel>
+  </div>
+  <form class="form" [formGroup]="sendImageForm">
+    <h2>Formulario</h2>
+    <div>
+      <label for="fileInput">Selecione uma imagem:</label>
+      <input type="file" id="fileInput" (change)="onFileSelected($event)" accept="image/*" formControlName="file"/>
+    </div>
+    <div *ngIf="previewUrl" class="preview-container">
+      <h3>Pré-visualização:</h3>
+      <div>
+        <p>tamanho minimo da imagem = 1920px x 300px</p>
+      </div>
+      <label for="fileInput">
+        <img [src]="previewUrl" alt="Pré-visualização da imagem" class="preview-image" />
+
+
+        <div class="content_form">
+          <label>
+            <h2 *ngIf="!editando" (click)="toggleEdicao()">{{ titulo }} </h2>
+            <input
+            *ngIf="editando"
+            [(ngModel)]="titulo"
+            class="titulo-input"
+            (blur)="toggleEdicao()"
+            (keydown.enter)="toggleEdicao()"
+            type="text"
+            autocomplete="off"
+            formControlName="title"
+            />
+          </label>
+          <label>
+            <h3 *ngIf="!editando" (click)="toggleEdicao()">
+              {{subtitulo}}
+            </h3>
+            <input
+            *ngIf="editando"
+            [(ngModel)]="subtitulo"
+            class="titulo-input"
+            (blur)="toggleEdicao()"
+            (keydown.enter)="toggleEdicao()"
+            type="text"
+            autocomplete="off"
+            formControlName="subtitle"
+            />
+          </label>
+        </div>
+      </label>
+    </div>
+    <button *ngIf="fileToUpload" (click)="uploadFile()">Enviar</button>
+    <p *ngIf="uploadProgress">{{ uploadProgress }}</p>
+  </form>
+</div>
+
+
+<ng-template #loading>
+  <mat-spinner></mat-spinner>
+</ng-template>

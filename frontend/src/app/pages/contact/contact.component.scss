@@ -1,0 +1,194 @@
+@import "../../global.scss";
+
+.subjectImage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url("../../../assets/images/contact/contactSubject.svg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  max-width: 100%;
+  min-height: 315px;
+
+  h1 {
+    font-size: 72px;
+    font-weight: 400;
+    color: white;
+    font-style: normal;
+    font-family: "Bebas Neue", sans-serif;
+    letter-spacing: 3.5px;
+  }
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin: 40px 20px;
+  /* Maior espaçamento ao redor */
+}
+
+.form-section {
+  flex: 1;
+  margin-right: 20px;
+  padding: 30px;
+  border-radius: 8px;
+
+
+
+  label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    cursor: pointer;
+  }
+
+  input,
+  select,
+  textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-bottom: 15px;
+    font-size: 14px;
+    cursor: pointer;
+  }
+
+  button {
+    background-color: #f25c05;
+    color: white;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s;
+  }
+
+  button:hover {
+    background-color: #d14a04;
+    /* Cor mais escura ao passar o mouse */
+  }
+}
+
+.address {
+  max-width: 100%;
+
+  .googleMaps {
+    flex: 1;
+    max-height: 450px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    .phone {
+      font-weight: 600;
+      font-size: 17px;
+      font-family: 'Epilogue', sans-serif;
+      color: #090909;
+    }
+  }
+}
+
+footer {
+  background-color: #5dc160;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Responsividade */
+@media (max-width: 1000px) {
+  .addressWrite{
+    flex-wrap: wrap;
+  }
+  .contact-container {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .form-section {
+    margin-right: 0;
+    margin-bottom: 20px;
+  }
+}
+
+textarea {
+  resize: none;
+}
+
+.snackbar-content {
+  color: white;
+  padding: 16px 24px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 500;
+  font-size: 15px;
+
+  &.success {
+    background-color: #4caf50; // Verde
+  }
+
+  &.error {
+    background-color: #f44336;
+  }
+}
+
+@media (max-width: 428px) {
+  .form-section {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .subjectImage {
+    display: none;
+  }
+}
+
+
+@media(max-width:650px) {
+  .address {
+    .googleMaps {
+
+      max-height: 350px;
+    }
+  }
+}
+
+@media(max-width:550px) {
+  .address {
+    .googleMaps {
+      display: none;
+    }
+  }
+}
+
+@media(max-width:350px) {
+  .address {
+    .googleMaps {
+      max-height: 150px;
+    }
+  }
+}

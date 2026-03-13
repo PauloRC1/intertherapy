@@ -1,0 +1,3 @@
+<div class="buttons">
+  <button *ngFor="let cor of cores, let index = index" mat-button [ngStyle]="{'background-color': cor}" (click)="changeService(especialidades[index])">{{especialidades[index]}}</button>
+</div>

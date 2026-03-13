@@ -1,0 +1,148 @@
+{
+  "header": {
+    "home-page": "Home Page",
+    "about": "About",
+    "services": "Services",
+    "team": "Team",
+    "contact": "Contact"
+  },
+  "mainPage": {
+    "ourMission": {
+      "title": "OUR MISSION",
+      "text": "Meeting the needs of our patients, exceeding expectations, and fulfilling desires are our greatest mission. We want to offer much more than methods and techniques in the field of child and adult neurorehabilitation, through a humanized, specialized, and interdisciplinary approach, promoting the full development of the potential of people with disabilities, allowing each of them and their families to enjoy the pleasure of living even more intensely."
+    },
+    "targetAudience": {
+      "title": "Target Audience",
+      "text": {
+        "items": {
+          "Pediatric and adult patients": "Pediatric and adult patients with some type of neurological condition",
+          "Developmental delays": "Developmental delays",
+          "Genetic syndromes (Down syndrome, rare diseases)": "Genetic syndromes",
+          "Intellectual disability": "Intellectual disability",
+          "Autism (ASD)": "Autism (ASD)",
+          "Other neurological system disorders": "Other neurological system disorders"
+        }
+      }
+    },
+    "ourSpecialities": {
+      "title": "OUR SPECIALITIES",
+      "specialties": {
+        "physiotherapy": {
+          "title": "physiotherapy",
+          "description": "Improve the physical function and quality of life of individuals through specific techniques and exercises."
+        },
+        "occupational therapy": {
+          "title": "occupational therapy",
+          "description": "Promote functional independence and quality of life by improving motor, cognitive, and emotional skills through targeted interventions."
+        },
+        "speech therapy": {
+          "title": "speech therapy",
+          "description": "Assess, diagnose, and treat communication, language, swallowing, and voice disorders, aiming to improve the function and quality of life of patients."
+        },
+        "psychology": {
+          "title": "psychology",
+          "description": "Understand and treat emotional, cognitive, and behavioral aspects to enhance the well-being and quality of life of individuals and their families."
+        },
+        "psychopedagogy": {
+          "title": "psychopedagogy",
+          "description": "Understand and intervene in learning processes, offering strategies for the development of educational and cognitive skills."
+        },
+        "psychomotricity": {
+          "title": "psychomotricity",
+          "description": "Use movement and body expression to promote the person's global development, integrating cognitive, emotional, and motor aspects."
+        }
+      }
+    }
+  },
+  "aboutUs": {
+    "history": {
+      "historyTitle": "HISTORY",
+      "the clinic":"the clinic",
+      "aboutUs.history.tatianeText":"Tatiane, founder and director of the clinic, has worked in the area of ​​neurofunctional rehabilitation since 2009 and, throughout her career, has specialized in methods aimed at neurological treatment, such as the Therasuit Method, with international experience, Direct Current Stimulation (TDCS), the Bobath Pediatric Neuroevolutionary Concept, among others.",
+      "Interdisciplinary":"Interdisciplinary",
+      "refers":"refers to the idea of ​​therapy / Thera = representing the history of our team through action with intensive protocols.",
+      "Vision":"Vision",
+      "Vision-Text":"To be a reference in the area of ​​Neurohabilitation by offering differentiated interdisciplinary therapeutic support, with specificity and excellence, completely meeting the needs of our patients and their families, ensuring that each story is individually unique and rich in details within our therapeutic monitoring.",
+      "Values":"Values",
+      "Values-Text":
+        {
+          "Interdisciplinarity": "Interdisciplinarity",
+          "Sensitivity": "Sensitivity",
+          "Welcoming": "Welcoming",
+          "Ethics": "Ethics",
+          "Specificity": "Specificity",
+          "Commitment": "Commitment",
+          "Objectivity": "Objectivity",
+          "Focus": "Focus",
+          "Knowledge": "Knowledge",
+          "Dedication": "Dedication",
+          "Love": "Love"
+        },
+      "title": "ABOUT US - HISTORY",
+      "text": "The Intertherapy Clinic was founded by physiotherapist Tatiane Tedeschi Roque on January 14, 2019, offering interdisciplinary services. Tatiane, the founder and director of the clinic, has worked in the neurofunctional rehabilitation field since 2009. Over her career, she has specialized in methods aimed at neurological treatment, such as the Therasuit Method, with international experience, direct current stimulation (TDCS), the Pediatric Neurodevelopmental Bobath Concept, among others."
+    },
+    "whyIntertherapy": {
+      "title": "Why Intertherapy?",
+      "text": "INTERTHERAPY: a feminine noun that conveys the idea of relationships, exchanges, coordination, partnerships, and contributions among areas and people. Inter = Interdisciplinarity; Therapy = refers to the idea of therapy; Thera = represents our team's history through action with intensive protocols."
+    },
+    "vision": {
+      "title": "VISION",
+      "text": "To be a reference in the field of Neurohabilitation, offering differentiated interdisciplinary therapeutic support with specificity and excellence, fully meeting the needs of our patients and their families, ensuring that each story is unique and rich in details within our therapeutic follow-up."
+    },
+    "values": {
+      "title": "VALUES",
+      "list": [
+        "Interdisciplinarity",
+        "Sensitivity",
+        "Reception",
+        "Ethics",
+        "Specificity",
+        "Commitment",
+        "Objectivity",
+        "Focus",
+        "Knowledge",
+        "Dedication",
+        "Love"
+      ]
+    }
+  },
+  "services": {
+    "physiotherapy": {
+      "title": "PHYSIOTHERAPY",
+      "description": "Physiotherapy Assessment in Neurology: This assessment encompasses the analysis of the main developmental milestones in sensorimotor aspects, emphasizing key clinical structures such as muscle strength, tone, musculoskeletal condition, primitive reflexes, protective reactions, and balance, among others. Complementary tools like baropodometry and gait analysis may be used when necessary."
+    },
+    "treatments": {
+      "title": "TREATMENTS",
+      "list": [
+        "Therasuit Method",
+        "ETCC/TDCS",
+        "Locomotor Training",
+        "Bobath Neuroevolutionary Concept",
+        "Lasertherapy",
+        "Virtual Reality – VR",
+        "Sensory Integration",
+        "ABA",
+        "PODD"
+      ]
+    }
+  },
+  "contact": {
+    "title": "CONTACT US",
+    "fields": {
+      "name": "NAME",
+      "email": "E-MAIL",
+      "reason": "REASON FOR CONTACT",
+      "message": "MESSAGE",
+      "businessHours": "BUSINESS HOURS",
+      "mondayToFriday": "MONDAY TO FRIDAY",
+      "telephone": "TELEPHONE",
+      "siteMap": "SITE MAP",
+      "aboutUs": "ABOUT US",
+      "services": "SERVICES",
+      "team": "TEAM",
+      "contactUs": "CONTACT US",
+      "talkToUs": "TALK TO US",
+      "socialMedia": "SOCIAL MEDIA"
+    }
+  }
+}

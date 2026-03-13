@@ -1,0 +1,11 @@
+@import '../../../../global.scss';
+.ServiceResume{
+display: flex;
+align-items: center;
+justify-content: center;
+flex-wrap: wrap;
+  .content{
+  max-width: 765px;
+}
+
+}

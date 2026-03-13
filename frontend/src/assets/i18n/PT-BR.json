@@ -1,0 +1,144 @@
+{
+  "header": {
+    "home-page": "Página Inicial",
+    "about": "Sobre Nós",
+    "services": "Serviços",
+    "team": "Equipe",
+    "contact": "Contato"
+  },
+  "title": "Bem-vindo ao Dashboard",
+  "mainPage": {
+    "ourMission": {
+      "title": "NOSSA MISSÃO",
+      "text": "Atender as necessidades de nossos pacientes, superar expectativas e realizar desejos são a nossa maior missão. Queremos oferecer muito mais do que métodos e técnicas na área de Neuroreabilitação Infantil e Adulto, por meio de um atendimento humanizado, especializado e interdisciplinar, promovendo o máximo desenvolvimento do potencial de pessoas com deficiência, permitindo que cada uma delas e suas famílias desfrutem ainda mais intensamente do prazer de viver."
+    },
+    "targetAudience": {
+      "title": "Público-Alvo",
+      "text": {
+        "items": {
+          "Pediatric and adult patients": "Pacientes pediátricos e adultos com algum tipo de condição neurológica",
+          "Developmental delays": "Atrasos no desenvolvimento",
+          "Genetic syndromes (Down syndrome, rare diseases)": "Síndromes genéticas",
+          "Intellectual disability": "Deficiência intelectual",
+          "Autism (ASD)": "Autismo (TEA)",
+          "Other neurological system disorders": "Outros transtornos do sistema neurológico"
+        }
+      }
+    },
+    "ourSpecialities": {
+      "title": "NOSSAS ESPECIALIDADES",
+      "specialties": {
+        "physiotherapy": {
+          "title": "Fisioterapia",
+          "description": "Melhorar a função física e a qualidade de vida dos indivíduos por meio de técnicas e exercícios específicos."
+        },
+        "occupational therapy": {
+          "title": "Terapia Ocupacional",
+          "description": "Promover a independência funcional e a qualidade de vida, por meio de intervenções que buscam melhorar as habilidades motoras, cognitivas e emocionais."
+        },
+        "speech therapy": {
+          "title": "Fonoaudiologia",
+          "description": "Avaliar, diagnosticar e tratar distúrbios de comunicação, linguagem, deglutição e voz, com o objetivo de melhorar a função e a qualidade de vida dos pacientes."
+        },
+        "psychology": {
+          "title": "Psicologia",
+          "description": "Compreender e tratar os aspectos emocionais, cognitivos e comportamentais, visando melhorar o bem-estar e a qualidade de vida dos indivíduos e suas famílias."
+        },
+        "psychopedagogy": {
+          "title": "Psicopedagogia",
+          "description": "Compreender e intervir nos processos de aprendizagem, oferecendo estratégias para o desenvolvimento das habilidades educacionais e cognitivas."
+        },
+        "psychomotricity": {
+          "title": "Psicomotricidade",
+          "description": "Utilizar o movimento e a expressão corporal para promover o desenvolvimento global da pessoa, integrando aspectos cognitivos, emocionais e motores."
+        }
+      }
+    }
+  },
+  "aboutUs": {
+    "history": {
+      "historyTitle": "HISTÓRIA",
+      "the clinic":"A Clínica",
+      "the founding": "foi fundada pela fisioterapeuta Tatiane Tedeschi Roque em 14 de janeiro de 2019, oferecendo serviços interdisciplinares. ",
+      "tatianeText":"Tatiane, fundadora e diretora da clínica, trabalha na área de reabilitação neurofuncional desde 2009 e, ao longo de sua carreira, especializou-se em métodos voltados para o tratamento neurológico, como o Método Therasuit, com experiências internacionais, estimulação por Corrente Direta (TDCS), o Conceito Neuroevolutivo Bobath Pediátrico, entre outros.",
+      "Values-Text":
+      {
+        "Interdisciplinarity":"Interdisciplinaridade",
+        "Sensitivity":"Sensibilidade",
+        "Welcoming":"Acolhimento",
+        "Ethics":"Ética",
+        "Specificity":"Especificidade",
+        "Commitment":"Comprometimento",
+        "Objectivity":"Objetividade",
+        "Focus":"Foco",
+        "Knowledge":"Conhecimento",
+        "Dedication":"Dedicação",
+        "Love":"Amor"
+      },
+      "Vision-Text":"Ser referência na área da Neurohabilitação por oferecer suporte terapêutico interdisciplinar diferenciado, com especificade e excelência, suprindo completamente as necessidades de nossos pacientes e de seus familiares, garantindo que cada história seja individualmente única e rica em detalhes dentro de nosso acompanhamento terapêutico."
+    },
+    "whyIntertherapy": {
+      "title": "Por que Intertherapy?",
+      "text": "substantivo feminino que transmite a ideia de relações, trocas, coordenação, parcerias e contribuições entre áreas e pessoas. Inter = Interdisciplinaridade; Therapy = refere-se à ideia de terapia; Thera = representa a história de nossa equipe por meio da ação com protocolos intensivos."
+    },
+    "vision": {
+      "title": "VISÃO",
+      "text": "Ser referência na área de Neuroreabilitação, oferecendo suporte terapêutico interdisciplinar diferenciado, com especificidade e excelência, atendendo plenamente às necessidades dos nossos pacientes e suas famílias, garantindo que cada história seja única e rica em detalhes dentro do nosso acompanhamento terapêutico."
+    },
+    "values": {
+      "title": "VALORES",
+      "list": [
+        "Interdisciplinaridade",
+        "Sensibilidade",
+        "Recepção",
+        "Ética",
+        "Especificidade",
+        "Comprometimento",
+        "Objetividade",
+        "Foco",
+        "Conhecimento",
+        "Dedicação",
+        "Amor"
+      ]
+    }
+  },
+  "services": {
+    "physiotherapy": {
+      "title": "FISIOTERAPIA",
+      "description": "Avaliação Fisioterapêutica em Neurologia: Esta avaliação abrange a análise dos principais marcos de desenvolvimento nos aspectos sensório-motores, enfatizando as principais estruturas clínicas, como força muscular, tônus, condição musculoesquelética, reflexos primitivos, reações protetoras e equilíbrio, entre outros. Quando necessário, são utilizadas ferramentas para análise complementar, como baropodometria e análise de marcha."
+    },
+    "treatments": {
+      "title": "TRATAMENTOS",
+      "list": [
+        "Método Therasuit",
+        "ETCC/TDCS",
+        "Treinamento Locomotor",
+        "Conceito Neuroevolutivo Bobath",
+        "Laserterapia",
+        "Realidade Virtual – VR",
+        "Integração Sensorial",
+        "ABA",
+        "PODD"
+      ]
+    }
+  },
+  "contact": {
+    "title": "FALE CONOSCO",
+    "fields": {
+      "name": "NOME",
+      "email": "E-MAIL",
+      "reason": "RAZÃO PARA CONTATO",
+      "message": "MENSAGEM",
+      "businessHours": "HORÁRIO DE FUNCIONAMENTO",
+      "mondayToFriday": "SEGUNDA A SEXTA",
+      "telephone": "TELEFONE",
+      "siteMap": "MAPA DO SITE",
+      "aboutUs": "SOBRE NÓS",
+      "services": "SERVIÇOS",
+      "team": "EQUIPE",
+      "contactUs": "CONTATE-NOS",
+      "talkToUs": "FALE CONOSCO",
+      "socialMedia": "MÍDIAS SOCIAIS"
+    }
+  }
+}

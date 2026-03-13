@@ -1,0 +1,5 @@
+# Secrets and local credentials
+backend/testGoogle/chaves/
+backend/testGoogle/client_secret_*.json
+backend/testGoogle/**/client_secret_*.json
+client_secret_*.json
